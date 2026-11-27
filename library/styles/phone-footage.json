@@ -1,0 +1,13 @@
+{
+ "id": "phone-footage",
+ "music": false,
+ "name": "Phone footage (UGC)",
+ "look": "Real smartphone footage: handheld vertical video with auto-exposure and auto white balance that hunt and settle, small-sensor noise in shadows, slight rolling-shutter wobble on fast moves, no film grain, no grade.",
+ "medium": "Everyday real locations and people; nothing staged-looking; imperfect framing.",
+ "motion": "The phone is held by a person: breath, small corrections, late reframes, occasional overshoot on a quick turn. Exposure re-adjusts after every pan.",
+ "palette": "Whatever the place gives; slightly cool indoor white balance, clipped windows.",
+ "best_for": "UGC-style ads, prank/reaction formats, 'caught on camera' fiction",
+ "sheet_style": "casual photo references, natural light",
+ "not": "NOT cinematic, NOT stabilised gimbal smoothness, NOT shallow movie depth of field, NOT colour graded.",
+ "negative": {}
+}

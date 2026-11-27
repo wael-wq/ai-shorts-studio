@@ -1,0 +1,30 @@
+# --- secrets and local settings ---
+.env
+.claude/settings.local.json
+__pycache__/
+*.pyc
+
+# --- personal work: never in the public repo ---
+# your shorts (stills, renders, finals, music) stay local
+shorts/*
+!shorts/.gitkeep
+# your cast, locations and props (your photos, sheets, plates)
+library/cast/*
+!library/cast/.gitkeep
+library/locations/*
+!library/locations/.gitkeep
+library/props/*
+!library/props/.gitkeep
+# upload cache (account media ids)
+library/higgsfield_media.json
+# hand-off queue and the claude.ai project builder
+handoff/
+chat-studio/
+
+# --- media anywhere ---
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.zip

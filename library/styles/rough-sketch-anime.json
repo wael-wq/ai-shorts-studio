@@ -1,0 +1,13 @@
+{
+ "id": "rough-sketch-anime",
+ "music": false,
+ "name": "Rough sketch anime",
+ "look": "Energetic rough animation: pencil-like lines that overshoot and stay open, loose colour patches that ignore the lines, a narrow loud palette, raw paper-white background areas.",
+ "medium": "Drawn fast and alive; construction lines left in; colour as quick fills.",
+ "motion": "Few drawings with wobbling held frames (the line boils), snappy timing, big smears on impacts.",
+ "palette": "Two or three loud colours plus black line and paper white.",
+ "best_for": "music clips, chaotic comedy, dream sequences",
+ "sheet_style": "rough pencil turnaround with colour notes",
+ "not": "NOT clean line art, NOT polished cel shading, NOT 3D, NOT smooth tweening.",
+ "negative": {}
+}

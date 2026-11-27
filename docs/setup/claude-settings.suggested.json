@@ -1,0 +1,26 @@
+{
+  "_comment": "Suggested .claude/settings.json for this repo. Review it, then copy it to .claude/settings.json yourself if you want it. It pre-approves the studio CLI, ffmpeg/ffprobe frame grabs, Higgsfield upload/download curls and Higgsfield read-only/estimate tools, and prints `studio status` at session start. Generation tools (generate_video, generate_image, ...) are deliberately NOT pre-approved, so every credit spend still asks you.",
+  "permissions": {
+    "allow": [
+      "Bash(python -m studio:*)",
+      "Bash(ffprobe:*)",
+      "Bash(ffmpeg -v error -y -ss:*)",
+      "Bash(curl -sS -X PUT --upload-file:*)",
+      "Bash(curl -sSL --create-dirs -o:*)",
+      "Bash(curl -sSL -o:*)",
+      "mcp__claude_ai_Higgsfield__models_explore",
+      "mcp__claude_ai_Higgsfield__balance",
+      "mcp__claude_ai_Higgsfield__estimate_video_cost",
+      "mcp__claude_ai_Higgsfield__estimate_image_cost",
+      "mcp__claude_ai_Higgsfield__media_upload",
+      "mcp__claude_ai_Higgsfield__media_confirm",
+      "mcp__claude_ai_Higgsfield__jobs_wait",
+      "mcp__claude_ai_Higgsfield__show_generation_by_ids"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {"hooks": [{"type": "command", "command": "python -m studio status"}]}
+    ]
+  }
+}

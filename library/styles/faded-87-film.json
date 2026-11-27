@@ -1,0 +1,13 @@
+{
+ "id": "faded-87-film",
+ "music": false,
+ "name": "Faded late-80s film",
+ "look": "Late-1980s film stock look: soft lenses, faded green-yellow cast, milky lifted blacks, strong halation around practicals and neon, heavy grain, gentle gate weave.",
+ "medium": "Live action on location at night or dusk; smoke and haze in the air.",
+ "motion": "Dolly and handheld mixed; occasional step-printed slow motion.",
+ "palette": "Green-yellow mids, warm neon accents, desaturated skin.",
+ "best_for": "romance, crime, moody music pieces",
+ "sheet_style": "film-still style portraits",
+ "not": "NOT clean digital, NOT teal-and-orange, NOT sharp.",
+ "negative": {}
+}

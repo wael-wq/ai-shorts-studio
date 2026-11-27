@@ -1,0 +1,13 @@
+{
+ "id": "cinematic-photoreal",
+ "music": false,
+ "name": "Cinematic photoreal",
+ "look": "Photoreal live-action cinema: shot on a large-format digital cinema camera with spherical prime lenses, natural skin with pores and fine asymmetries, motivated practical light, true blacks, gentle highlight roll-off, fine organic grain.",
+ "medium": "Real people, real materials, real physics. Skin is never waxy; fabric has weave and weight; surfaces carry dust, wear and fingerprints.",
+ "motion": "Real-time human motion with weight and follow-through. Camera behaves like a physical rig or a human operator.",
+ "palette": "Graded but natural: neutral whites, skin protected, colour comes from the location's own sources.",
+ "best_for": "dramatic shorts, commercials, creator-as-star stories, realism tests",
+ "sheet_style": "photographic reference sheet on seamless grey, soft even light",
+ "not": "NOT CGI, NOT plastic skin, NOT HDR halos, NOT beauty filter, NOT oversharpened, NOT video-game render.",
+ "negative": {}
+}

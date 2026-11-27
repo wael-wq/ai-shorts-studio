@@ -1,0 +1,13 @@
+{
+ "id": "sitcom-90s",
+ "music": false,
+ "name": "90s multi-camera sitcom",
+ "look": "1990s multi-camera studio sitcom on video: high-key warm tungsten, soft fill from every side, flat theatrical staging toward the audience, slight video softness and bloom, a living-room set with a fourth wall missing.",
+ "medium": "Real actors on a built set; slightly heightened acting for the back row.",
+ "motion": "Pedestal-mounted studio cameras, simple cuts between angles, actors hit marks and hold for laughs.",
+ "palette": "Warm, saturated wardrobe and set colours; no deep shadows anywhere.",
+ "best_for": "comedy series with a laugh track, talking-animal sitcoms",
+ "sheet_style": "cast promo photos against the set",
+ "not": "NOT cinematic shallow focus, NOT handheld, NOT moody low-key light.",
+ "negative": {}
+}

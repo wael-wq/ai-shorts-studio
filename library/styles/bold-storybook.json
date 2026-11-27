@@ -1,0 +1,13 @@
+{
+ "id": "bold-storybook",
+ "music": false,
+ "name": "Bold storybook palette",
+ "look": "Live action staged like a storybook: symmetrical centred compositions, bold colour in large clean fields (each area one strong colour), warm light, lifted warm blacks, flat-on camera angles and precise set dressing.",
+ "medium": "Real actors in carefully designed, colour-blocked sets and costumes.",
+ "motion": "Locked-off frames, straight lateral dollies and whip pans between symmetrical setups.",
+ "palette": "Pastel and primary blocks; greens pushed toward yellow; never teal-and-orange.",
+ "best_for": "quirky comedy, ads, character introductions",
+ "sheet_style": "centred character portraits against colour-blocked walls",
+ "not": "NOT handheld, NOT desaturated, NOT gritty.",
+ "negative": {}
+}

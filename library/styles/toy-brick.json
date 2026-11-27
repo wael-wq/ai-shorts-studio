@@ -1,0 +1,13 @@
+{
+ "id": "toy-brick",
+ "music": false,
+ "name": "Toy brick animation",
+ "look": "Brick-film: characters are small interlocking-brick minifigure-style toys with printed faces, sets built from plastic bricks with visible studs, macro photography with shallow depth of field.",
+ "medium": "Only plastic brick parts; faces are printed and change by swapping prints; hands are C-shaped clips.",
+ "motion": "Stop-motion stepping, limited joint articulation (hips, shoulders, wrists rotate only), tiny camera scale moves.",
+ "palette": "Primary plastic colours, glossy highlights, slight scratches on well-used parts.",
+ "best_for": "parodies of your own concepts, action comedy, series templates",
+ "sheet_style": "toy figure product shots: front, back, side on white",
+ "not": "NOT real brand logos on any part, NOT human anatomy, NOT smooth CG motion, NOT fingers.",
+ "negative": {}
+}

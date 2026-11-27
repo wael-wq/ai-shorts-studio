@@ -1,0 +1,13 @@
+{
+ "id": "cinematic-anamorphic-day",
+ "music": false,
+ "name": "Cinematic anamorphic day",
+ "look": "Photoreal live-action cinema in a photochemical 35mm anamorphic film look for 16:9: oval bokeh, horizontal flare streaks only from the sun, slightly soft frame edges with a sharp centre, fine organic grain, gentle halation on highlights, natural skin with pores and fine asymmetries, hard desert daylight from a high pale sun, a bleached white salt ground, a warm orange dust storm, a pale washed sky, true blacks only in silhouettes.",
+ "medium": "Real people, real materials, real physics. Skin is never waxy; fabric has weave and weight; surfaces carry dust, wear and fingerprints.",
+ "motion": "Real-time human motion with weight and follow-through. Camera behaves like a physical rig or a human operator.",
+ "palette": "Hard desert daylight: bleached white salt, warm orange-ochre dust, pale washed sky, skin protected; true blacks only in silhouettes; colour comes from the sun and the dust.",
+ "best_for": "grounded desert and storm sequences",
+ "sheet_style": "photographic reference sheet on seamless grey, soft even light",
+ "not": "NOT CGI, NOT plastic skin, NOT HDR halos, NOT digital-clean, NOT beauty filter, NOT oversharpened, NOT video-game render.",
+ "negative": {}
+}

@@ -1,0 +1,13 @@
+{
+ "id": "vhs-camcorder",
+ "music": false,
+ "name": "VHS camcorder",
+ "look": "Late-80s/early-90s home camcorder on VHS: soft low-resolution image, chroma bleed on reds, tracking noise bands, slightly crushed highlights, auto-focus hunting, date stamp optional.",
+ "medium": "Real people and places, amateur framing, built-in mic sound.",
+ "motion": "Handheld by a family member: zooms in and out with the rocker, uneven pans.",
+ "palette": "Washed colours, warm tungsten indoors, blown windows.",
+ "best_for": "found-footage fiction, nostalgia, horror",
+ "sheet_style": "snapshot-style photos",
+ "not": "NOT 4K-sharp, NOT cinematic grade, NOT stable.",
+ "negative": {}
+}

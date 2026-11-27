@@ -1,0 +1,13 @@
+{
+ "id": "feature-anime",
+ "music": false,
+ "name": "Feature-film anime",
+ "look": "Theatrical feature anime: realistic body proportions and realistically sized eyes, clean closed line art with varying weight, 3–5 hard-edged tones per surface (base, mid, deep shadow, light, rim), lush painted backgrounds of equal quality.",
+ "medium": "Every pixel drawn. Characters and world in the same hand. Light is designed as tone shapes.",
+ "motion": "Full animation, not limited: no held drawings, no still frames with a camera sliding over them; secondary motion in hair and cloth; the world keeps moving.",
+ "palette": "Clean saturated daylight or rich dusk palettes; skies carry the mood.",
+ "best_for": "action, romance, coming-of-age, epic moments",
+ "sheet_style": "anime model sheet: front, 3/4, profile, back in clean line + tones",
+ "not": "NOT chibi, NOT oversized eyes, NOT flat two-tone, NOT airbrushed gradients, NOT 3D-looking, NOT limited TV animation.",
+ "negative": {}
+}

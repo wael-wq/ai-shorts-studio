@@ -1,0 +1,13 @@
+{
+ "id": "painted-2d-gouache",
+ "music": false,
+ "name": "Painted 2D (gouache)",
+ "look": "Hand-painted 2D animation in opaque gouache: visible brush strokes, dry-brush edges, paper tooth showing through thin passes, flat tone steps instead of gradients, painted backgrounds made by the same hand as the characters.",
+ "medium": "Every frame is painted. Shapes are simplified and graphic; light is painted as colour shifts, not rendered.",
+ "motion": "Stepped motion, animated mostly on twos with a slight stutter; smear frames on fast moves; holds that still breathe (the paint boils subtly).",
+ "palette": "Limited, warm-leaning palette with one saturated accent per scene; shadows are coloured, never grey.",
+ "best_for": "fables, emotional shorts, music pieces",
+ "sheet_style": "painted model sheet in the same gouache on toned paper",
+ "not": "NOT 3D, NOT vector-clean, NOT smooth interpolation, NOT glossy, NOT photoreal anywhere in frame.",
+ "negative": {}
+}

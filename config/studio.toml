@@ -1,0 +1,48 @@
+# Studio configuration. The `studio` CLI and every agent read this file.
+# Change values here; never hard-code them in agents or prompts.
+
+[studio]
+name = "Studio"
+language = "English"
+aspect = "9:16"
+short_seconds = [15, 60]          # target runtime of a finished short (min, max)
+
+[render]
+# How generations run:
+#   "handoff" — Higgsfield unlimited works only from Claude chat/Cowork, not Claude Code. Agents queue jobs
+#               (studio handoff add), the user pastes handoff/PASTE.txt into Claude chat, results are pulled back
+#               from the account history (read-only) with studio handoff done.
+#   "direct"  — agents call generate_* from Claude Code (spends credits; needs the budget gate).
+generation = "direct"
+# Higgsfield model ids, checked with models_explore on 2026-11-18. Re-check if a call is rejected.
+video_model = "seedance_2_5"      # t2v, or omni_reference: start_image/end_image + image/video/audio references
+video_lengths = [4, 30]           # whole seconds per generation
+generate_audio = true             # Seedance generates dialogue, foley and ambience in the clip (native audio)
+draft_first = true                # draft:true (480p) first, then finalize the keeper with draft_job_id
+final_resolution = "1080p"
+lipsync_model = "sync_so"         # optional repair when a good take's mouth misses its line
+image_model = "nano_banana_pro"   # sheets, plates, scene stills (up to 14 image_references)
+image_model_alt = "flux_3_image"  # second opinion when identity drifts
+text_image_model = "gpt_image_2_6" # anything with readable text (posters, signs, title cards)
+higgsfield_folder_id = ""         # optional Higgsfield folder for all generations; empty = none
+output_size = [1080, 1920]
+fps = 24
+
+[budget]
+# use_unlim = true: every generation asks Higgsfield for the plan's unlimited allowance (use_unlim: true).
+# If a model/setting isn't covered, Higgsfield REJECTS the request instead of charging; the agent reports it
+# and never retries on credits without the user's yes. The credit budget gate is skipped in this mode.
+use_unlim = false                 # true only on a plan with an unlimited allowance
+credits_per_short = 600           # only used when use_unlim = false
+max_takes_per_shot = 3            # still applies (time and QA effort)
+
+[qa]
+# Optional: an interpreter with faster-whisper, to check that the spoken lines match the script.
+whisper_python = ""               # e.g. a venv python with faster-whisper; empty = skip transcript checks
+
+[edit]
+captions = false                  # burn the dialogue as captions (most of these shorts run without)
+caption_fontfile = "C:/Windows/Fonts/arialbd.ttf"
+caption_rtl = false               # true for Arabic/Hebrew captions
+end_card = ""                     # e.g. "to be continued…"; empty = none
+loudness_lufs = -14

@@ -1,0 +1,13 @@
+{
+ "id": "stylised-3d-painterly",
+ "music": false,
+ "name": "Stylised 3D, painterly",
+ "look": "High-end animated feature in stylised 3D with a hand-painted 2D overlay: sculpted volumes and real light, flat-brush texture on every surface, chunky planar shading with hard colour blocks, chromatic shadows, faint visible construction lines and paper grain.",
+ "medium": "3D forms that read as painted; edges have brush character; materials simplified into painted planes.",
+ "motion": "Appealing feature animation: clear poses, squash and stretch kept subtle, deliberate timing with holds.",
+ "palette": "Rich, designed colour script per scene; warm/cool contrast between key and shadow.",
+ "best_for": "family comedy, adventures, character-driven shorts",
+ "sheet_style": "turnaround of the 3D character with the same painterly finish",
+ "not": "NOT photoreal, NOT smooth plastic CG, NOT toy-like gloss, NOT anime.",
+ "negative": {}
+}

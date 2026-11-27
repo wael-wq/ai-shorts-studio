@@ -1,0 +1,13 @@
+{
+ "id": "mixed-media-2d-live",
+ "music": false,
+ "name": "2D character in live action",
+ "look": "A hand-drawn 2D character composited into real photoreal footage: only the character's body, hair and clothes are illustrated; everything they touch and everything around them stays photoreal.",
+ "medium": "The character keeps flat drawn shading but receives the real scene's light direction and casts a real contact shadow; real objects are never redrawn.",
+ "motion": "Character animated on twos; the real world and camera move in real time.",
+ "palette": "Character in their own limited palette; world graded naturally.",
+ "best_for": "whimsical everyday stories, ads, magical realism",
+ "sheet_style": "2D model sheet on white, plus one test composite",
+ "not": "NOT a fully drawn background, NOT a photoreal character, NOT props turning into drawings.",
+ "negative": {}
+}

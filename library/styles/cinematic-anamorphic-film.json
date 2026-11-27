@@ -1,0 +1,13 @@
+{
+ "id": "cinematic-anamorphic-film",
+ "music": false,
+ "name": "Cinematic anamorphic film",
+ "look": "Photoreal live-action cinema in a photochemical 35mm anamorphic film look reframed for vertical 9:16: oval bokeh, horizontal flare streaks only from bright point lights, slightly soft frame edges with a sharp centre, fine organic grain, gentle halation on highlights, natural skin with pores and fine asymmetries, motivated practical light, steel-blue night with warm sodium pools, true blacks with readable shadows.",
+ "medium": "Real people, real materials, real physics. Skin is never waxy; fabric has weave and weight; surfaces carry dust, wear and fingerprints.",
+ "motion": "Real-time human motion with weight and follow-through. Camera behaves like a physical rig or a human operator.",
+ "palette": "Graded but natural: neutral whites, skin protected, colour comes from the location's own sources.",
+ "best_for": "grounded night-city dream thrillers, creator-as-star trailers",
+ "sheet_style": "photographic reference sheet on seamless grey, soft even light",
+ "not": "NOT CGI, NOT plastic skin, NOT HDR halos, NOT digital-clean, NOT beauty filter, NOT oversharpened, NOT video-game render.",
+ "negative": {}
+}

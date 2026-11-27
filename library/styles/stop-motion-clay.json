@@ -1,0 +1,13 @@
+{
+ "id": "stop-motion-clay",
+ "music": false,
+ "name": "Stop-motion clay",
+ "look": "Handmade stop-motion: plasticine characters with fingerprints and tool marks, felt and fabric costumes, miniature sets built from real materials, practical miniature lighting with real shadows.",
+ "medium": "Everything is a physical miniature; scale cues (fabric weave, slightly too-large dust) sell the size.",
+ "motion": "Animated on twos with tiny frame-to-frame jitter (boiling clay), replacement mouths that snap between shapes, no motion blur.",
+ "palette": "Warm tactile colours; materials keep their own colour.",
+ "best_for": "whimsical comedy, holiday stories, 'how it's made' gags",
+ "sheet_style": "photo of the clay puppet on a turntable against grey card",
+ "not": "NOT CGI, NOT smooth motion, NOT motion blur, NOT photoreal humans.",
+ "negative": {}
+}

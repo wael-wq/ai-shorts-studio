@@ -1,0 +1,13 @@
+{
+ "id": "paper-collage",
+ "music": false,
+ "name": "Paper collage",
+ "look": "Cut-paper collage animation: black-and-white photo cut-outs with torn edges, coloured paper shapes, visible paper fibres and drop shadows, hand-drawn marker circles and arrows, a red accent colour.",
+ "medium": "Flat paper layers moved under a camera; everything has a cut edge and a shadow.",
+ "motion": "Stop-motion paper puppetry: hinged limbs, jumps between positions, layers sliding at different speeds.",
+ "palette": "Greyscale photos + newsprint + one red accent.",
+ "best_for": "explainers, history pieces, music visuals",
+ "sheet_style": "cut-out puppet laid flat with separated limbs",
+ "not": "NOT 3D, NOT smooth vector animation, NOT glossy.",
+ "negative": {}
+}
