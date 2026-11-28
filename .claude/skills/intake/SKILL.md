@@ -14,10 +14,10 @@ If the user pastes their own story or shot table, treat it as **their writing**:
 1. **Look:** live-action photoreal · 3D animated · 2D painted or anime · stop-motion or clay · mixed media (offer the matching `library/styles/` recipe names).
 2. **Length:** 15 s (3 shots) · 30 s (6 shots) · 60 s · one continuous take.
 3. **Aspect:** 9:16 (TikTok, Reels, Shorts) · 16:9 (showcase or YouTube) · 2.39:1 letterboxed inside 16:9.
-4. **Camera style:** locked and composed · slow cinematic moves (slides, push-ins) · handheld documentary · big sweeping (drone, orbit, crane).
+4. **Camera style:** locked and composed · slow cinematic moves (slides, push-ins) · handheld documentary · big sweeping (drone, orbit, crane). Then translate the answer into named angles, lenses (mm), a camera or film look and lighting setups from `film-craft`, never "cinematic".
 
 ## Round 2: story and people
-1. **Lead:** the user (Soul identity from photos) · an invented character · a character from the user's own design sheet · no people (creatures or places).
+1. **Lead:** a recurring series cast (masked or costumed, `film-craft` §9) · the user (Soul identity from photos) · an invented character · a character from the user's own design sheet · no people (creatures or places).
 2. **Dialogue:** none (picture and sound only) · 1-3 short lines · dialogue-led (warn: lip-sync is weak) · narration or VO.
 3. **Tone or genre:** epic · thriller or mind-bending · drama · comedy · horror · wonder.
 4. **Ending:** twist · triumphant · open or haunting · loop.

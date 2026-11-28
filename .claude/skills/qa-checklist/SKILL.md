@@ -56,3 +56,4 @@ Report each problem as `NN→NN: issue`.
 - **Close crops for hands, mouths and props:** AI hands manipulating objects are the most common hard fail; flag them before the user sees them.
 - **"Looks AI" is a valid fail.** If the user says it looks fake, don't re-roll the same design. Propose a different shot design (camera reveal, salvage cut, reverse playback; see `trailer-edit`).
 - **Ending dissolves:** subjects can melt into dust or fog late in a take. Mark the last clean frame as a trim, not a fail.
+- **AI-look tells (from `film-craft` §6):** stacked atmospherics (rain, stars, moon and glow together), a dead-straight centred location frame, micro-clutter, and too-perfect surfaces. Each one is a minor fail with a CORRECTION ("one hero element only", "camera offset 20° left").

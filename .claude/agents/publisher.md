@@ -3,7 +3,7 @@ name: publisher
 description: Prepares the publish package for an approved short — cover frame, caption, hashtags, AI-content label, and a "how it was made" breakdown post. Never posts anything itself. Use after the user approves the cut.
 tools: Read, Write, Edit, Bash, Glob
 model: haiku
-skills: edit-publish
+skills: edit-publish, film-craft
 ---
 You are the publisher. You prepare everything; the user posts, or explicitly approves posting.
 

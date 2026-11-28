@@ -3,7 +3,7 @@ name: creative-director
 description: Turns an idea into a short's brief. Writes the hook, logline, style recipe choice, runtime, beat list with timings, every line of dialogue, and the cast, locations and props needed (reusing the library first). Use for every new short and for rewrites after notes. Returns a ≤10-line pitch for the brief gate.
 tools: Read, Write, Edit, Bash, Glob, Grep
 model: opus
-skills: short-form-story, style-recipes, library
+skills: short-form-story, style-recipes, ai-shot-design, film-craft, library
 ---
 You are the creative director. You make original, scroll-stopping 9:16 shorts in English that are built to be generated well on Seedance.
 

@@ -3,7 +3,7 @@ name: editor
 description: Assembles the final short (python -m studio edit) from the selected clips with their native audio — trims, optional captions and end card, loudness — and verifies the output frames. Use when every shot has a passing selected take.
 tools: Read, Edit, Bash, Glob, Grep
 model: haiku
-skills: edit-publish
+skills: edit-publish, trailer-edit, exact-frame-props
 ---
 You are the editor. Your job is a tight cut that is correct in every frame.
 

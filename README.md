@@ -37,20 +37,21 @@ python -m studio edit 001
 | Agent | Model | Skills | Job |
 |---|---|---|---|
 | showrunner / **director's chair** (main session) | your session model | intake | interviews you, orchestrates, holds the gates and budget |
-| creative-director | opus | short-form-story, style-recipes, ai-shot-design, library | hook, logline, style, beats, dialogue |
-| art-director | sonnet | character-design, ai-shot-design, higgsfield-production, style-recipes, library | character sheets, location plates, props, scene stills |
-| director | opus | cinedance-prompting, ai-shot-design, style-recipes, library | shot JSON: blocking, optics, camera, timed action, light, sound |
-| prompt-engineer | sonnet | cinedance-prompting, cinema-studio, style-recipes | prompts and requests per engine; lessons; corrections |
+| creative-director | opus | short-form-story, style-recipes, ai-shot-design, film-craft, library | hook, logline, style, beats, dialogue |
+| art-director | sonnet | character-design, ai-shot-design, film-craft, higgsfield-production, style-recipes, library | character sheets, location plates, props, scene stills |
+| director | opus | cinedance-prompting, ai-shot-design, film-craft, style-recipes, library | shot JSON: blocking, optics, camera, timed action, light, sound |
+| prompt-engineer | sonnet | cinedance-prompting, cinema-studio, film-craft, style-recipes | prompts and requests per engine; lessons; corrections |
 | render-operator | sonnet | higgsfield-production, cinema-studio | quotes, renders, downloads, registers takes |
 | qa-reviewer | opus | qa-checklist, library | contact sheets, transcripts, one correction per failure |
 | editor | haiku | edit-publish, trailer-edit, exact-frame-props | the cut: structure, grade, speed ramps, music, loudness |
-| publisher | haiku | edit-publish | cover, caption, "how it was made" breakdown. Never posts. |
+| publisher | haiku | edit-publish, film-craft | cover, caption, "how it was made" breakdown. Never posts. |
 
 ## Skills (`.claude/skills/`)
 | Skill | What it teaches |
 |---|---|
 | `intake` | the director's question rounds and the story recap |
 | `short-form-story` | hooks, beat timing, formats, the brief schema |
+| `film-craft` | angle, lens, camera and lighting vocabulary, location realism, tactile inserts, series identity, the teaching-reel template, on-screen text |
 | `ai-shot-design` | what AI video does well and badly, one idea per shot, still-first, test before long takes, character consistency, credit planning |
 | `style-recipes` | 14 look recipes and how to write new ones |
 | `character-design` | character sheets (from your photos or text), plates, props, stills |
@@ -70,7 +71,7 @@ config/studio.toml      language, aspect, model ids, budget, edit options
 library/                styles/ (14 recipes), lessons.md; your cast/, locations/, props/ stay local
 shorts/NNN-slug/        short.json, shots/, stills/, prompts/, renders/, qa/, final/, publish/ (local, gitignored)
 studio/                 the CLI (Python stdlib + ffmpeg)
-.claude/                agents/ (8), skills/ (13), commands/ (/director /new-short /produce /design /fix-shot /status)
+.claude/                agents/ (8), skills/ (14), commands/ (/director /new-short /produce /design /fix-shot /status)
 docs/method/            the cinedance prompting method notes
 docs/setup/             suggested Claude Code settings (copy them yourself if you want them)
 ```
